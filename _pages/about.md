@@ -22,7 +22,7 @@ I received my BEng degree from the Department of Computer Science and Engineerin
 
 My current research primarily focuses on Human-Computer Interaction (HCI) in the context of Human-AI Collaboration and Creativity Supporting, particularly as it relates to [Intangible Cultural Heritage (ICH)](https://ich.unesco.org/en/what-is-intangible-heritage-00003). I am also interested in Interactive Visual Analytics, with a focus on Explainable AI (XAI) and multi-modal models. All of them aim to empower users  in complex task-solving processes (e.g., content creation, data analysis) driven by, or designed for, advanced AI models, ensuring these systems remain aligned with human value
 
-Feel free to reach out to me if you have any questions. **I am currently seeking a postdoctoral position.**
+**I am currently seeking a postdoctoral position.**
 
 <span class='anchor' id='-news'></span>
 <body>
@@ -31,6 +31,12 @@ Feel free to reach out to me if you have any questions. **I am currently seeking
 
 <div class="news-container">
   <ul id="news-list">
+    <li>
+     <strong>2026.11</strong>: I successfully defended my PhD thesis! 🎉
+    </li>   
+     <li>
+     <strong>2026.08</strong>: 🎉🎉 One paper is accepted by ACM UIST 2026. Cpngrats to all the co-authors! 
+    </li>   
     <li>
       <strong>2026.04</strong>: Attending to ACM CHI 2026 (Barcelona, Spain)!
     </li>    
@@ -69,6 +75,7 @@ Feel free to reach out to me if you have any questions. **I am currently seeking
     </li>
   </ul>
 </div>
+
 
 <style>
   .news-container {
@@ -120,11 +127,13 @@ Feel free to reach out to me if you have any questions. **I am currently seeking
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">UIST 2026</div><img src='images/simusation.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-
 SiMUSation: An Interactive Visitor Experience Simulation Framework to Support Museum Exhibition Design \\
-[**Huanchen Wang**](https://wanghchen.github.io), Qiuming Chen, Zhonghao Ji, Ruqi Sun, [Zhichao Lu](https://www.zhichaolu.com/),  [Yuxin Ma](https://cse.sustech.edu.cn/faculty/~mayx/)
+[**Huanchen Wang**](https://wanghchen.github.io), Qiuming Chen, Zhonghao Ji, [Ruqi Sun](https://ruqisun.top/), [Zhichao Lu](https://www.zhichaolu.com/),  [Yuxin Ma](https://cse.sustech.edu.cn/faculty/~mayx/)
 
-Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST 2026), 2026, to appear.
+Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST 2026), 2026.
+
+[<a href="https://dl.acm.org/doi/10.1145/3830398.3830560">ACM Digital Library</a>] | [<a href="https://arxiv.org/pdf/2608.16067">arxiv</a>] 
+
 </div>
 </div>
 
@@ -139,7 +148,7 @@ Proceedings of the 39th Annual ACM Symposium on User Interface Software and Tech
 
 IEEE Transactions on Visualization and Computer Graphics, 32(1):615-625 (VIS 2025), 2026.
 
-[[IEEE Xplore]](https://ieeexplore.ieee.org/abstract/document/11264374) | [[arxiv]](https://arxiv.org/abs/2509.14571) | [<a href="/publications/vismodal/vismodal.mp4">demo</a>]
+[[IEEE Xplore]](https://ieeexplore.ieee.org/abstract/document/11264374) | [[arxiv]](https://arxiv.org/pdf/2509.14571) | [<a href="/publications/vismodal/vismodal.mp4">demo</a>]
 </div>
 </div>
 
@@ -163,7 +172,7 @@ Proceedings of the 38th Annual ACM Symposium on User Interface Software and Tech
 
 Proceedings of the ACM on Human-Computer Interaction, 9(7):1-29  (CSCW 2025), 2025.
 
-[<a href="https://dl.acm.org/doi/10.1145/3757497">ACM Digital Library</a>] | [<a href="https://arxiv.org/abs/2502.09577">arxiv</a>] 
+[<a href="https://dl.acm.org/doi/10.1145/3757497">ACM Digital Library</a>] | [<a href="https://arxiv.org/pdf/2502.09577">arxiv</a>] 
 </div>
 </div>
 
