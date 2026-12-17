@@ -133,7 +133,6 @@ SiMUSation: An Interactive Visitor Experience Simulation Framework to Support Mu
 Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST 2026), 2026.
 
 [<a href="https://dl.acm.org/doi/10.1145/3830398.3830560">ACM Digital Library</a>] | [<a href="https://arxiv.org/pdf/2608.16067">arxiv</a>] 
-
 </div>
 </div>
 
