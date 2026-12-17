@@ -253,11 +253,11 @@ Proceedings of the ACM CHI Conference on Human Factors in Computing Systems (CHI
 <span class='anchor' id='-services'></span>
 # 🔨 Services
 
-- Reviewer of ACM CHI 2023-2026.
-- Reviewr of IEEE PacificVis 2026.
+- Reviewer of ACM CHI 2023-2027.
+- Reviewr of IEEE PacificVis 2026-2027.
 - Reviewer of ACM UIST 2025.
-- Reviewer of ACM CSCW 2024, 2025.
-- PC Member of Special Track on Cultural Heritage of VINCI 2025.
+- Reviewer of ACM CSCW 2024-2026.
+- PC Member of of VINCI 2025-2026.
 - Reviewer of ICHEC (Chinese CHI) 2024, 2025.
 - Reviewer of ChinaVis 2024.
 
